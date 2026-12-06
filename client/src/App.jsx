@@ -2,7 +2,11 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
+<<<<<<< HEAD
 const API = import.meta.env.VITE_API_URL || "http://localhost:3000/api";
+=======
+const API = "http://localhost:3000/api";
+>>>>>>> a6f8d15b0ba28c1285b73f250360260ae5d4654c
 
 function loadRazorpayCheckout() {
   return new Promise((resolve) => {
